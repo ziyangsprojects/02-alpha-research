@@ -71,6 +71,7 @@ def combine_raw_yahoo_blocks(
             frame = frame.loc[:, ["Date", "Close"]].copy()
             frame["month"] = (
                 pd.to_datetime(frame["Date"], utc=True, errors="raise")
+                .dt.tz_localize(None)
                 .dt.to_period("M")
             )
             ticker_frames.append(frame)
