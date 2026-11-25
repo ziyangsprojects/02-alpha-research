@@ -1,0 +1,10 @@
+{
+  "price_file": "data/processed/monthly_etf_close_2010_2024.csv",
+  "price_file_sha256": "32b38c76b324c5db4f97803ac2e991a756195f1a5a1af44ab43c6b806043ba0d",
+  "months": 180,
+  "instruments": 10,
+  "first_price_month": "2010-01-31",
+  "last_price_month": "2024-12-31",
+  "first_return_month": "2011-02-28",
+  "last_return_month": "2024-12-31"
+}
